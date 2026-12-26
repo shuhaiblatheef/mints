@@ -260,7 +260,7 @@ h1{font-size:clamp(32px,4.2vw,64px);line-height:1.04;font-weight:380;letter-spac
 
 <style>
 #team{overflow:hidden}
-#team ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.2vw,20px);margin-top:clamp(48px,6vw,100px);padding-bottom:70px}
+#team ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.2vw,20px);margin-top:clamp(48px,6vw,100px);padding-bottom:70px}
 #team li{transform:translateY(calc(var(--d,0)*1px));perspective:900px}
 #team .ph{position:relative;aspect-ratio:4/5;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s}
 #team .ph>div{position:absolute;inset:0;overflow:hidden;clip-path:inset(calc((1 - var(--o,1))*19%) calc((1 - var(--o,1))*11%) round calc((1 - var(--o,1))*160px + 2px));background:var(--green)}
@@ -268,7 +268,7 @@ h1{font-size:clamp(32px,4.2vw,64px);line-height:1.04;font-weight:380;letter-spac
 #team .gl{position:absolute;inset:0;opacity:calc(1 - var(--o,1));background:radial-gradient(ellipse 26% 12% at 34% 32%,rgba(255,255,255,.95),transparent 70%),linear-gradient(160deg,rgba(143,224,180,.6),rgba(57,93,45,.75) 60%,rgba(20,35,15,.9));opacity:calc((1 - var(--o,1))*.7)}
 #team .rm{position:absolute;inset:calc(19% - 9px) calc(11% - 9px);border:9px solid var(--green);border-radius:150px;opacity:calc(1 - var(--o,1)*1.6);pointer-events:none}
 #team h3{font-size:clamp(18px,1.5vw,23px);font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-top:16px}#team p{font-size:16px;color:#4b5a42;line-height:1.35;margin-top:4px}
-@media(max-width:900px){#team ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}#team li:first-child{grid-column:1/-1}}
+@media(max-width:900px){#team ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}}
 </style>
 <section class="sec" id="team"><h2 class="kx">The flight crew.</h2><ul id="crew"></ul></section>
 
